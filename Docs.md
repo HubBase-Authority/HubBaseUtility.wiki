@@ -7,8 +7,10 @@
 | HubBaseUnified | The Unified launcher |
 | **HubBaseUtility** | *The Utility programs* |
 
-Programs (as of 04.08.2026):
-- 0 - Prints "Hello world".
-- 1 - string/int/float detector.
-- 2 - Calculator.
-- ProgramCycle - Program cycler.
+Programs (as of 05.08.2026):
+| Program id | What it does |
+| --- | --- |
+| 0 | Prints "Hello world" |
+| 1 | string/int/float detector |
+| 2 | Calculator |
+| ProgramCycle | Program cycler |
